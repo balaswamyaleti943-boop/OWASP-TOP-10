@@ -203,7 +203,7 @@ sudo nmap 192.168.0.112 -sV
 ```
 
 - I opened the bWAPP login page in the browser.
-- ![img-17](Images/img-17.jpeg)
+- ![img-17](Images/img-17.png)
 - I created a new user account with the required credentials and logged in to the application.
 - ![img-18](Images/img-18.jpeg)
 - I selected **A6 – Base64 Encoding (Secret)** from the vulnerability menu and clicked the Hack button.
