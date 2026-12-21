@@ -214,7 +214,7 @@ sudo nmap 192.168.0.112 -sV
 - I copied the cookie value and decoded it using Base64 decoding.
 - ![img-21](Images/img-21.jpeg)
 - After decoding, I was able to view the original secret value.
-- ![img-22](Images/img-22.jpeg)
+- ![img-22](Images/img-22.png)
 
 ### Conclusion
 
