@@ -203,18 +203,18 @@ sudo nmap 192.168.0.112 -sV
 ```
 
 - I opened the bWAPP login page in the browser.
-- ![img-17](images/Img-17.jpeg)
+- ![img-17](Images/img-17.jpeg)
 - I created a new user account with the required credentials and logged in to the application.
-- ![img-18](images/Img-18.jpeg)
+- ![img-18](Images/img-18.jpeg)
 - I selected **A6 – Base64 Encoding (Secret)** from the vulnerability menu and clicked the Hack button.
-- ![img-19](images/Img-19.jpeg)
+- ![img-19](Images/img-19.jpeg)
 - After the page loaded, I right-clicked and selected Inspect to open the browser Developer Tools.
-- ![img-20](images/Img-20.jpeg)
+- ![img-20](Images/img-20.jpeg)
 - I navigated to **Storage → Cookies** and located the cookie containing the encoded secret.
 - I copied the cookie value and decoded it using Base64 decoding.
-- ![img-21](images/Img-21.jpeg)
+- ![img-21](Images/img-21.jpeg)
 - After decoding, I was able to view the original secret value.
-- ![img-22](images/Img-22.jpeg)
+- ![img-22](Images/img-22.jpeg)
 
 ### Conclusion
 
